@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T08:08:34.702230+00:00",
+  "fetched_at": "2026-12-02T06:20:28.977985+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -18,43 +18,43 @@
     "author": "Zakky Aulia Aldrin"
   },
   "language_line_counts": {
-    "Python": 1325,
     "Dart": 15513,
     "Swift": 88,
     "C++": 650,
     "Kotlin": 104,
     "C": 222,
     "HTML": 530,
+    "Python": 1325,
     "TypeScript": 3604,
     "CSS": 1417,
     "JavaScript": 442
   },
   "language_commit_counts": {
-    "Python": 5,
     "Dart": 184,
     "Swift": 9,
     "C++": 9,
     "Kotlin": 4,
     "C": 8,
     "HTML": 2,
+    "Python": 5,
     "TypeScript": 70,
     "CSS": 2,
     "JavaScript": 2
   },
   "recent_repos": [
     {
-      "name": "Zakkyaulia",
-      "language": "Python",
-      "pushed_at": "2026-11-30T17:48:51Z",
-      "updated_at": "2026-11-12T09:58:20Z",
+      "name": "pemobKilas",
+      "language": "Dart",
+      "pushed_at": "2026-12-02T03:59:08Z",
+      "updated_at": "2026-11-06T02:03:52Z",
       "stargazers_count": 0,
       "fork": false
     },
     {
-      "name": "pemobKilas",
-      "language": "Dart",
-      "pushed_at": "2026-11-29T10:24:19Z",
-      "updated_at": "2026-11-06T02:03:52Z",
+      "name": "Zakkyaulia",
+      "language": "Python",
+      "pushed_at": "2026-12-01T08:08:35Z",
+      "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
     },
@@ -2728,6 +2728,11 @@
             "contributionCount": 0,
             "date": "2026-12-01",
             "weekday": 2
+          },
+          {
+            "contributionCount": 0,
+            "date": "2026-12-02",
+            "weekday": 3
           }
         ]
       }
