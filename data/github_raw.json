@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T11:10:54.397516+00:00",
+  "fetched_at": "2026-12-06T19:40:42.416038+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -45,7 +45,7 @@
     {
       "name": "Zakkyaulia",
       "language": "Python",
-      "pushed_at": "2026-12-06T02:52:56Z",
+      "pushed_at": "2026-12-06T11:10:55Z",
       "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
@@ -531,49 +531,6 @@
       },
       "public": true,
       "created_at": "2026-11-05T12:24:17Z"
-    },
-    {
-      "id": "19296822934",
-      "type": "MemberEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1447634697,
-        "name": "Ghezy123/BE-KILAS",
-        "url": "https://api.github.com/repos/Ghezy123/BE-KILAS"
-      },
-      "payload": {
-        "member": {
-          "login": "Zakkyaulia",
-          "id": 164708214,
-          "node_id": "U_kgDOCdE_dg",
-          "avatar_url": "https://avatars.githubusercontent.com/u/164708214?v=4",
-          "gravatar_id": "",
-          "url": "https://api.github.com/users/Zakkyaulia",
-          "html_url": "https://github.com/Zakkyaulia",
-          "followers_url": "https://api.github.com/users/Zakkyaulia/followers",
-          "following_url": "https://api.github.com/users/Zakkyaulia/following{/other_user}",
-          "gists_url": "https://api.github.com/users/Zakkyaulia/gists{/gist_id}",
-          "starred_url": "https://api.github.com/users/Zakkyaulia/starred{/owner}{/repo}",
-          "subscriptions_url": "https://api.github.com/users/Zakkyaulia/subscriptions",
-          "organizations_url": "https://api.github.com/users/Zakkyaulia/orgs",
-          "repos_url": "https://api.github.com/users/Zakkyaulia/repos",
-          "events_url": "https://api.github.com/users/Zakkyaulia/events{/privacy}",
-          "received_events_url": "https://api.github.com/users/Zakkyaulia/received_events",
-          "type": "User",
-          "user_view_type": "public",
-          "site_admin": false
-        },
-        "action": "added"
-      },
-      "public": true,
-      "created_at": "2026-11-06T03:26:11Z"
     }
   ],
   "contributions_data": {
