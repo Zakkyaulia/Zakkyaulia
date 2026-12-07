@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-07T02:40:42.425735+07:00",
+  "processed_at": "2026-12-07T08:37:18.395388+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -80,16 +80,16 @@
     "subtitle": "total sejak awal bulan"
   },
   "card3_year_contributions": {
-    "percentage": 82,
+    "percentage": 99,
     "total_year": 107,
-    "total_lifetime": 131,
+    "total_lifetime": 108,
     "subtitle": "dari seluruh\nkontribusi"
   },
   "card4_recent_repo": {
     "name": "Zakkyaulia",
     "language": "Python",
     "language_color": "#3572a5",
-    "relative_time": "kemarin"
+    "relative_time": "5 jam lalu"
   },
   "languages": [
     {
