@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T11:29:21.669933+00:00",
+  "fetched_at": "2026-12-08T22:48:39.588172+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -45,7 +45,7 @@
     {
       "name": "Zakkyaulia",
       "language": "Python",
-      "pushed_at": "2026-12-08T00:12:09Z",
+      "pushed_at": "2026-12-08T11:29:22Z",
       "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
@@ -358,58 +358,6 @@
       },
       "public": true,
       "created_at": "2026-11-11T13:41:06Z"
-    },
-    {
-      "id": "26543322679",
-      "type": "PushEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1448972308,
-        "name": "Davyd19/Kirana",
-        "url": "https://api.github.com/repos/Davyd19/Kirana"
-      },
-      "payload": {
-        "repository_id": 1448972308,
-        "push_id": 49396769223,
-        "ref": "refs/heads/main",
-        "head": "49d5b8139ff49ef943394679f4c01efbdc0a5368",
-        "before": "7e8424b1288d44fa0e2ecd8dde97577114533e79"
-      },
-      "public": true,
-      "created_at": "2026-11-07T20:52:47Z"
-    },
-    {
-      "id": "26540745789",
-      "type": "PushEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1448972308,
-        "name": "Davyd19/Kirana",
-        "url": "https://api.github.com/repos/Davyd19/Kirana"
-      },
-      "payload": {
-        "repository_id": 1448972308,
-        "push_id": 49399710372,
-        "ref": "refs/heads/main",
-        "head": "c572c59275d116808aed4d9f9a11fde22faa544c",
-        "before": "49d5b8139ff49ef943394679f4c01efbdc0a5368"
-      },
-      "public": true,
-      "created_at": "2026-11-07T21:34:58Z"
     }
   ],
   "contributions_data": {
