@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-07T17:45:29.978637+07:00",
+  "processed_at": "2026-12-08T07:12:08.227136+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -71,7 +71,7 @@
     }
   },
   "card1_last_active": {
-    "value": "8 hari lalu",
+    "value": "9 hari lalu",
     "subtitle": "aktivitas publik terbaru",
     "repo": "pemobKilas"
   },
@@ -89,7 +89,7 @@
     "name": "Zakkyaulia",
     "language": "Python",
     "language_color": "#3572a5",
-    "relative_time": "9 jam lalu"
+    "relative_time": "kemarin"
   },
   "languages": [
     {
@@ -857,7 +857,7 @@
           "weekday": 1,
           "day": 8,
           "month": 12,
-          "is_future": true
+          "is_future": false
         },
         {
           "date": "2026-12-09",
@@ -921,19 +921,19 @@
       "action": "Mengirim perubahan kode",
       "repo": "BE-KILAS",
       "icon": "commit",
-      "relative_time": "17 hari lalu"
+      "relative_time": "18 hari lalu"
     },
     {
       "action": "Mengirim perubahan kode",
       "repo": "pemobKilas",
       "icon": "commit",
-      "relative_time": "17 hari lalu"
+      "relative_time": "18 hari lalu"
     },
     {
       "action": "Membuat branch baru",
       "repo": "web_prof",
       "icon": "branch",
-      "relative_time": "22 hari lalu"
+      "relative_time": "23 hari lalu"
     }
   ]
 }
