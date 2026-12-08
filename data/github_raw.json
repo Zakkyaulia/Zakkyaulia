@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T00:12:08.216988+00:00",
+  "fetched_at": "2026-12-08T11:29:21.669933+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -45,7 +45,7 @@
     {
       "name": "Zakkyaulia",
       "language": "Python",
-      "pushed_at": "2026-12-07T10:45:31Z",
+      "pushed_at": "2026-12-08T00:12:09Z",
       "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
@@ -410,32 +410,6 @@
       },
       "public": true,
       "created_at": "2026-11-07T21:34:58Z"
-    },
-    {
-      "id": "26498228811",
-      "type": "PushEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1448972308,
-        "name": "Davyd19/Kirana",
-        "url": "https://api.github.com/repos/Davyd19/Kirana"
-      },
-      "payload": {
-        "repository_id": 1448972308,
-        "push_id": 49358365581,
-        "ref": "refs/heads/main",
-        "head": "fb53e5173ef7a5e31f1774f5856d6615002cb804",
-        "before": "0498630b3f4436574dda660c325286a193a9f5c5"
-      },
-      "public": true,
-      "created_at": "2026-11-07T12:05:53Z"
     }
   ],
   "contributions_data": {
