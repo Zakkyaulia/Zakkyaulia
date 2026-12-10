@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-10T05:57:04.076117+07:00",
+  "processed_at": "2026-12-10T18:00:09.086580+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -86,10 +86,10 @@
     "subtitle": "dari seluruh\nkontribusi"
   },
   "card4_recent_repo": {
-    "name": "pemobKilas",
-    "language": "Dart",
-    "language_color": "#00b4ab",
-    "relative_time": "kemarin"
+    "name": "Zakkyaulia",
+    "language": "Python",
+    "language_color": "#3572a5",
+    "relative_time": "12 jam lalu"
   },
   "languages": [
     {
