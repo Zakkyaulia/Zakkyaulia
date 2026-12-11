@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T11:00:09.079316+00:00",
+  "fetched_at": "2026-12-11T04:14:56.087216+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -12,49 +12,47 @@
   },
   "latest_qualifying_commit": {
     "repo": "pemobKilas",
-    "sha": "127b968",
-    "date": "2026-11-29T10:24:14Z",
-    "message": "Penyesuaian dan nyambungin BE selain notifikasi",
+    "sha": "4dcb696",
+    "date": "2026-12-11T00:58:36Z",
+    "message": "feat: add home screen, notification model, settings, and testing screens",
     "author": "Zakky Aulia Aldrin"
   },
   "language_line_counts": {
+    "Dart": 15203,
+    "Kotlin": 10,
+    "Swift": 6,
+    "C++": 3,
     "Python": 1325,
-    "Dart": 15513,
-    "Swift": 88,
-    "C++": 650,
-    "Kotlin": 104,
-    "C": 222,
-    "HTML": 530,
     "TypeScript": 3604,
     "CSS": 1417,
-    "JavaScript": 442
+    "JavaScript": 442,
+    "HTML": 484
   },
   "language_commit_counts": {
+    "Dart": 167,
+    "Kotlin": 2,
+    "Swift": 3,
+    "C++": 1,
     "Python": 5,
-    "Dart": 184,
-    "Swift": 9,
-    "C++": 9,
-    "Kotlin": 4,
-    "C": 8,
-    "HTML": 2,
     "TypeScript": 70,
     "CSS": 2,
-    "JavaScript": 2
+    "JavaScript": 2,
+    "HTML": 1
   },
   "recent_repos": [
     {
-      "name": "Zakkyaulia",
-      "language": "Python",
-      "pushed_at": "2026-12-09T22:57:05Z",
-      "updated_at": "2026-11-12T09:58:20Z",
+      "name": "pemobKilas",
+      "language": "Dart",
+      "pushed_at": "2026-12-11T00:58:44Z",
+      "updated_at": "2026-11-06T02:03:52Z",
       "stargazers_count": 0,
       "fork": false
     },
     {
-      "name": "pemobKilas",
-      "language": "Dart",
-      "pushed_at": "2026-12-09T15:52:32Z",
-      "updated_at": "2026-11-06T02:03:52Z",
+      "name": "Zakkyaulia",
+      "language": "Python",
+      "pushed_at": "2026-12-10T11:00:10Z",
+      "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
     },
@@ -361,7 +359,7 @@
     }
   ],
   "contributions_data": {
-    "totalContributions": 108,
+    "totalContributions": 112,
     "weeks": [
       {
         "contributionDays": [
@@ -2414,9 +2412,14 @@
             "weekday": 3
           },
           {
-            "contributionCount": 0,
+            "contributionCount": 2,
             "date": "2026-12-10",
             "weekday": 4
+          },
+          {
+            "contributionCount": 2,
+            "date": "2026-12-11",
+            "weekday": 5
           }
         ]
       }

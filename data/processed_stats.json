@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-10T18:00:09.086580+07:00",
+  "processed_at": "2026-12-11T11:14:56.096425+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -71,38 +71,38 @@
     }
   },
   "card1_last_active": {
-    "value": "11 hari lalu",
+    "value": "3 jam lalu",
     "subtitle": "aktivitas publik terbaru",
     "repo": "pemobKilas"
   },
   "card2_month_contributions": {
-    "value": "0",
+    "value": "4",
     "subtitle": "total sejak awal bulan"
   },
   "card3_year_contributions": {
     "percentage": 99,
-    "total_year": 107,
-    "total_lifetime": 108,
+    "total_year": 111,
+    "total_lifetime": 112,
     "subtitle": "dari seluruh\nkontribusi"
   },
   "card4_recent_repo": {
-    "name": "Zakkyaulia",
-    "language": "Python",
-    "language_color": "#3572a5",
-    "relative_time": "12 jam lalu"
+    "name": "pemobKilas",
+    "language": "Dart",
+    "language_color": "#00b4ab",
+    "relative_time": "3 jam lalu"
   },
   "languages": [
     {
       "name": "Dart",
-      "count": 15513,
+      "count": 15203,
       "color": "#00b4ab",
-      "percentage": 65
+      "percentage": 68
     },
     {
       "name": "TypeScript",
       "count": 3604,
       "color": "#3178c6",
-      "percentage": 15
+      "percentage": 16
     },
     {
       "name": "CSS",
@@ -118,9 +118,9 @@
     },
     {
       "name": "Lainnya",
-      "count": 2036,
+      "count": 945,
       "color": "#8b949e",
-      "percentage": 8
+      "percentage": 4
     }
   ],
   "heatmap": {
@@ -870,8 +870,8 @@
         },
         {
           "date": "2026-12-10",
-          "count": 0,
-          "level": 0,
+          "count": 2,
+          "level": 2,
           "weekday": 3,
           "day": 10,
           "month": 12,
@@ -879,12 +879,12 @@
         },
         {
           "date": "2026-12-11",
-          "count": 0,
-          "level": 0,
+          "count": 2,
+          "level": 2,
           "weekday": 4,
           "day": 11,
           "month": 12,
-          "is_future": true
+          "is_future": false
         },
         {
           "date": "2026-12-12",
@@ -912,28 +912,28 @@
       "5": "Nov",
       "10": "Des"
     },
-    "active_weeks": 9,
+    "active_weeks": 10,
     "total_weeks": 12,
-    "active_weeks_text": "Aktif 9 dari 12 minggu"
+    "active_weeks_text": "Aktif 10 dari 12 minggu"
   },
   "recent_activities": [
     {
       "action": "Mengirim perubahan kode",
       "repo": "BE-KILAS",
       "icon": "commit",
-      "relative_time": "20 hari lalu"
+      "relative_time": "21 hari lalu"
     },
     {
       "action": "Mengirim perubahan kode",
       "repo": "pemobKilas",
       "icon": "commit",
-      "relative_time": "20 hari lalu"
+      "relative_time": "21 hari lalu"
     },
     {
       "action": "Membuat branch baru",
       "repo": "web_prof",
       "icon": "branch",
-      "relative_time": "25 hari lalu"
+      "relative_time": "26 hari lalu"
     }
   ]
 }
