@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-12T04:35:26.844306+07:00",
+  "processed_at": "2026-12-12T18:38:01.702361+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -89,7 +89,7 @@
     "name": "Zakkyaulia",
     "language": "Python",
     "language_color": "#3572a5",
-    "relative_time": "kemarin"
+    "relative_time": "14 jam lalu"
   },
   "languages": [
     {
@@ -919,6 +919,12 @@
   "recent_activities": [
     {
       "action": "Mengirim perubahan kode",
+      "repo": "pemobKilas",
+      "icon": "commit",
+      "relative_time": "2 hari lalu"
+    },
+    {
+      "action": "Mengirim perubahan kode",
       "repo": "BE-KILAS",
       "icon": "commit",
       "relative_time": "kemarin"
@@ -926,12 +932,6 @@
     {
       "action": "Mengirim perubahan kode",
       "repo": "BE-KILAS",
-      "icon": "commit",
-      "relative_time": "22 hari lalu"
-    },
-    {
-      "action": "Mengirim perubahan kode",
-      "repo": "pemobKilas",
       "icon": "commit",
       "relative_time": "22 hari lalu"
     }
