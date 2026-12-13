@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-13T10:33:56.562098+07:00",
+  "processed_at": "2026-12-14T01:40:08.813546+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -71,44 +71,44 @@
     }
   },
   "card1_last_active": {
-    "value": "9 jam lalu",
+    "value": "kemarin",
     "subtitle": "aktivitas publik terbaru",
     "repo": "pemobKilas"
   },
   "card2_month_contributions": {
-    "value": "6",
+    "value": "14",
     "subtitle": "total sejak awal bulan"
   },
   "card3_year_contributions": {
     "percentage": 99,
-    "total_year": 113,
-    "total_lifetime": 114,
+    "total_year": 121,
+    "total_lifetime": 122,
     "subtitle": "dari seluruh\nkontribusi"
   },
   "card4_recent_repo": {
     "name": "pemobKilas",
     "language": "Dart",
     "language_color": "#00b4ab",
-    "relative_time": "50 menit lalu"
+    "relative_time": "1 jam lalu"
   },
   "languages": [
     {
       "name": "Dart",
-      "count": 20340,
+      "count": 16828,
       "color": "#00b4ab",
-      "percentage": 74
+      "percentage": 70
     },
     {
       "name": "TypeScript",
       "count": 3604,
       "color": "#3178c6",
-      "percentage": 13
+      "percentage": 15
     },
     {
       "name": "CSS",
       "count": 1417,
       "color": "#563d7c",
-      "percentage": 5
+      "percentage": 6
     },
     {
       "name": "Python",
@@ -118,78 +118,13 @@
     },
     {
       "name": "Lainnya",
-      "count": 947,
+      "count": 942,
       "color": "#8b949e",
-      "percentage": 3
+      "percentage": 4
     }
   ],
   "heatmap": {
     "weeks": [
-      [
-        {
-          "date": "2026-09-21",
-          "count": 2,
-          "level": 2,
-          "weekday": 0,
-          "day": 21,
-          "month": 9,
-          "is_future": false
-        },
-        {
-          "date": "2026-09-22",
-          "count": 0,
-          "level": 0,
-          "weekday": 1,
-          "day": 22,
-          "month": 9,
-          "is_future": false
-        },
-        {
-          "date": "2026-09-23",
-          "count": 0,
-          "level": 0,
-          "weekday": 2,
-          "day": 23,
-          "month": 9,
-          "is_future": false
-        },
-        {
-          "date": "2026-09-24",
-          "count": 0,
-          "level": 0,
-          "weekday": 3,
-          "day": 24,
-          "month": 9,
-          "is_future": false
-        },
-        {
-          "date": "2026-09-25",
-          "count": 0,
-          "level": 0,
-          "weekday": 4,
-          "day": 25,
-          "month": 9,
-          "is_future": false
-        },
-        {
-          "date": "2026-09-26",
-          "count": 0,
-          "level": 0,
-          "weekday": 5,
-          "day": 26,
-          "month": 9,
-          "is_future": false
-        },
-        {
-          "date": "2026-09-27",
-          "count": 0,
-          "level": 0,
-          "weekday": 6,
-          "day": 27,
-          "month": 9,
-          "is_future": false
-        }
-      ],
       [
         {
           "date": "2026-09-28",
@@ -897,43 +832,108 @@
         },
         {
           "date": "2026-12-13",
-          "count": 2,
-          "level": 2,
+          "count": 10,
+          "level": 4,
           "weekday": 6,
           "day": 13,
           "month": 12,
           "is_future": false
+        }
+      ],
+      [
+        {
+          "date": "2026-12-14",
+          "count": 0,
+          "level": 0,
+          "weekday": 0,
+          "day": 14,
+          "month": 12,
+          "is_future": false
+        },
+        {
+          "date": "2026-12-15",
+          "count": 0,
+          "level": 0,
+          "weekday": 1,
+          "day": 15,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0,
+          "level": 0,
+          "weekday": 2,
+          "day": 16,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2026-12-17",
+          "count": 0,
+          "level": 0,
+          "weekday": 3,
+          "day": 17,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2026-12-18",
+          "count": 0,
+          "level": 0,
+          "weekday": 4,
+          "day": 18,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0,
+          "level": 0,
+          "weekday": 5,
+          "day": 19,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2026-12-20",
+          "count": 0,
+          "level": 0,
+          "weekday": 6,
+          "day": 20,
+          "month": 12,
+          "is_future": true
         }
       ]
     ],
     "month_columns": {
       "0": "Sep",
       "1": "Okt",
-      "5": "Nov",
-      "10": "Des"
+      "4": "Nov",
+      "9": "Des"
     },
-    "active_weeks": 10,
+    "active_weeks": 9,
     "total_weeks": 12,
-    "active_weeks_text": "Aktif 10 dari 12 minggu"
+    "active_weeks_text": "Aktif 9 dari 12 minggu"
   },
   "recent_activities": [
+    {
+      "action": "Menerbitkan rilis baru",
+      "repo": "pemobKilas",
+      "icon": "release",
+      "relative_time": "1 jam lalu"
+    },
+    {
+      "action": "Menerbitkan rilis baru",
+      "repo": "pemobKilas",
+      "icon": "release",
+      "relative_time": "kemarin"
+    },
     {
       "action": "Mengirim perubahan kode",
       "repo": "pemobKilas",
       "icon": "commit",
-      "relative_time": "3 hari lalu"
-    },
-    {
-      "action": "Mengirim perubahan kode",
-      "repo": "BE-KILAS",
-      "icon": "commit",
-      "relative_time": "2 hari lalu"
-    },
-    {
-      "action": "Mengirim perubahan kode",
-      "repo": "BE-KILAS",
-      "icon": "commit",
-      "relative_time": "23 hari lalu"
+      "relative_time": "kemarin"
     }
   ]
 }
