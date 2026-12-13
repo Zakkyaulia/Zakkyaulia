@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T11:38:01.693415+00:00",
+  "fetched_at": "2026-12-13T03:33:56.555709+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -12,28 +12,28 @@
   },
   "latest_qualifying_commit": {
     "repo": "pemobKilas",
-    "sha": "4dcb696",
-    "date": "2026-12-11T00:58:36Z",
-    "message": "feat: add home screen, notification model, settings, and testing screens",
+    "sha": "c33bdb1",
+    "date": "2026-12-12T17:46:21Z",
+    "message": "test: add integration tests, local SQLite database, and profile/search features",
     "author": "Zakky Aulia Aldrin"
   },
   "language_line_counts": {
-    "Python": 1325,
-    "Dart": 15203,
+    "Dart": 20340,
+    "Swift": 8,
     "Kotlin": 10,
-    "Swift": 6,
     "C++": 3,
+    "Python": 1325,
     "TypeScript": 3604,
     "CSS": 1417,
     "JavaScript": 442,
     "HTML": 484
   },
   "language_commit_counts": {
-    "Python": 5,
-    "Dart": 167,
+    "Dart": 204,
+    "Swift": 4,
     "Kotlin": 2,
-    "Swift": 3,
     "C++": 1,
+    "Python": 5,
     "TypeScript": 70,
     "CSS": 2,
     "JavaScript": 2,
@@ -41,18 +41,18 @@
   },
   "recent_repos": [
     {
-      "name": "Zakkyaulia",
-      "language": "Python",
-      "pushed_at": "2026-12-11T21:35:28Z",
-      "updated_at": "2026-11-12T09:58:20Z",
+      "name": "pemobKilas",
+      "language": "Dart",
+      "pushed_at": "2026-12-13T02:43:52Z",
+      "updated_at": "2026-11-06T02:03:52Z",
       "stargazers_count": 0,
       "fork": false
     },
     {
-      "name": "pemobKilas",
-      "language": "Dart",
-      "pushed_at": "2026-12-11T00:58:44Z",
-      "updated_at": "2026-11-06T02:03:52Z",
+      "name": "Zakkyaulia",
+      "language": "Python",
+      "pushed_at": "2026-12-12T11:38:02Z",
+      "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
     },
@@ -411,47 +411,8 @@
     }
   ],
   "contributions_data": {
-    "totalContributions": 112,
+    "totalContributions": 114,
     "weeks": [
-      {
-        "contributionDays": [
-          {
-            "contributionCount": 1,
-            "date": "2025-12-07",
-            "weekday": 0
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-08",
-            "weekday": 1
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-09",
-            "weekday": 2
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-10",
-            "weekday": 3
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-11",
-            "weekday": 4
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-12",
-            "weekday": 5
-          },
-          {
-            "contributionCount": 0,
-            "date": "2025-12-13",
-            "weekday": 6
-          }
-        ]
-      },
       {
         "contributionDays": [
           {
@@ -2477,6 +2438,15 @@
             "contributionCount": 0,
             "date": "2026-12-12",
             "weekday": 6
+          }
+        ]
+      },
+      {
+        "contributionDays": [
+          {
+            "contributionCount": 2,
+            "date": "2026-12-13",
+            "weekday": 0
           }
         ]
       }

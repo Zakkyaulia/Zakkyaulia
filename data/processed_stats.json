@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-12T18:38:01.702361+07:00",
+  "processed_at": "2026-12-13T10:33:56.562098+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -71,56 +71,56 @@
     }
   },
   "card1_last_active": {
-    "value": "kemarin",
+    "value": "9 jam lalu",
     "subtitle": "aktivitas publik terbaru",
     "repo": "pemobKilas"
   },
   "card2_month_contributions": {
-    "value": "4",
+    "value": "6",
     "subtitle": "total sejak awal bulan"
   },
   "card3_year_contributions": {
     "percentage": 99,
-    "total_year": 111,
-    "total_lifetime": 112,
+    "total_year": 113,
+    "total_lifetime": 114,
     "subtitle": "dari seluruh\nkontribusi"
   },
   "card4_recent_repo": {
-    "name": "Zakkyaulia",
-    "language": "Python",
-    "language_color": "#3572a5",
-    "relative_time": "14 jam lalu"
+    "name": "pemobKilas",
+    "language": "Dart",
+    "language_color": "#00b4ab",
+    "relative_time": "50 menit lalu"
   },
   "languages": [
     {
       "name": "Dart",
-      "count": 15203,
+      "count": 20340,
       "color": "#00b4ab",
-      "percentage": 68
+      "percentage": 74
     },
     {
       "name": "TypeScript",
       "count": 3604,
       "color": "#3178c6",
-      "percentage": 16
+      "percentage": 13
     },
     {
       "name": "CSS",
       "count": 1417,
       "color": "#563d7c",
-      "percentage": 6
+      "percentage": 5
     },
     {
       "name": "Python",
       "count": 1325,
       "color": "#3572a5",
-      "percentage": 6
+      "percentage": 5
     },
     {
       "name": "Lainnya",
-      "count": 945,
+      "count": 947,
       "color": "#8b949e",
-      "percentage": 4
+      "percentage": 3
     }
   ],
   "heatmap": {
@@ -897,12 +897,12 @@
         },
         {
           "date": "2026-12-13",
-          "count": 0,
-          "level": 0,
+          "count": 2,
+          "level": 2,
           "weekday": 6,
           "day": 13,
           "month": 12,
-          "is_future": true
+          "is_future": false
         }
       ]
     ],
@@ -921,19 +921,19 @@
       "action": "Mengirim perubahan kode",
       "repo": "pemobKilas",
       "icon": "commit",
+      "relative_time": "3 hari lalu"
+    },
+    {
+      "action": "Mengirim perubahan kode",
+      "repo": "BE-KILAS",
+      "icon": "commit",
       "relative_time": "2 hari lalu"
     },
     {
       "action": "Mengirim perubahan kode",
       "repo": "BE-KILAS",
       "icon": "commit",
-      "relative_time": "kemarin"
-    },
-    {
-      "action": "Mengirim perubahan kode",
-      "repo": "BE-KILAS",
-      "icon": "commit",
-      "relative_time": "22 hari lalu"
+      "relative_time": "23 hari lalu"
     }
   ]
 }
