@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-14T01:40:08.813546+07:00",
+  "processed_at": "2026-12-14T15:23:56.037859+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -71,30 +71,30 @@
     }
   },
   "card1_last_active": {
-    "value": "kemarin",
+    "value": "4 jam lalu",
     "subtitle": "aktivitas publik terbaru",
     "repo": "pemobKilas"
   },
   "card2_month_contributions": {
-    "value": "14",
+    "value": "17",
     "subtitle": "total sejak awal bulan"
   },
   "card3_year_contributions": {
-    "percentage": 99,
-    "total_year": 121,
-    "total_lifetime": 122,
+    "percentage": 100,
+    "total_year": 124,
+    "total_lifetime": 124,
     "subtitle": "dari seluruh\nkontribusi"
   },
   "card4_recent_repo": {
     "name": "pemobKilas",
     "language": "Dart",
     "language_color": "#00b4ab",
-    "relative_time": "1 jam lalu"
+    "relative_time": "4 jam lalu"
   },
   "languages": [
     {
       "name": "Dart",
-      "count": 16828,
+      "count": 16653,
       "color": "#00b4ab",
       "percentage": 70
     },
@@ -843,8 +843,8 @@
       [
         {
           "date": "2026-12-14",
-          "count": 0,
-          "level": 0,
+          "count": 3,
+          "level": 2,
           "weekday": 0,
           "day": 14,
           "month": 12,
@@ -912,28 +912,28 @@
       "4": "Nov",
       "9": "Des"
     },
-    "active_weeks": 9,
+    "active_weeks": 10,
     "total_weeks": 12,
-    "active_weeks_text": "Aktif 9 dari 12 minggu"
+    "active_weeks_text": "Aktif 10 dari 12 minggu"
   },
   "recent_activities": [
     {
       "action": "Menerbitkan rilis baru",
       "repo": "pemobKilas",
       "icon": "release",
-      "relative_time": "1 jam lalu"
-    },
-    {
-      "action": "Menerbitkan rilis baru",
-      "repo": "pemobKilas",
-      "icon": "release",
-      "relative_time": "kemarin"
+      "relative_time": "4 jam lalu"
     },
     {
       "action": "Mengirim perubahan kode",
       "repo": "pemobKilas",
       "icon": "commit",
       "relative_time": "kemarin"
+    },
+    {
+      "action": "Menerbitkan rilis baru",
+      "repo": "pemobKilas",
+      "icon": "release",
+      "relative_time": "15 jam lalu"
     }
   ]
 }

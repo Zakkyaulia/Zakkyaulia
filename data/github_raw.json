@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T18:40:08.809835+00:00",
+  "fetched_at": "2026-12-14T08:23:56.028750+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -12,13 +12,13 @@
   },
   "latest_qualifying_commit": {
     "repo": "pemobKilas",
-    "sha": "1d01335",
-    "date": "2026-12-13T12:57:47Z",
-    "message": "penutupan harusnya",
+    "sha": "c1afce7",
+    "date": "2026-12-14T03:45:33Z",
+    "message": "chore: remove all comments from source code",
     "author": "Zakky Aulia Aldrin"
   },
   "language_line_counts": {
-    "Dart": 16828,
+    "Dart": 16653,
     "Swift": 6,
     "Kotlin": 10,
     "Python": 1325,
@@ -28,7 +28,7 @@
     "HTML": 484
   },
   "language_commit_counts": {
-    "Dart": 209,
+    "Dart": 320,
     "Swift": 3,
     "Kotlin": 2,
     "Python": 5,
@@ -41,7 +41,7 @@
     {
       "name": "pemobKilas",
       "language": "Dart",
-      "pushed_at": "2026-12-13T17:18:50Z",
+      "pushed_at": "2026-12-14T03:45:42Z",
       "updated_at": "2026-11-06T02:03:52Z",
       "stargazers_count": 0,
       "fork": false
@@ -49,7 +49,7 @@
     {
       "name": "Zakkyaulia",
       "language": "Python",
-      "pushed_at": "2026-12-13T03:33:57Z",
+      "pushed_at": "2026-12-13T18:40:09Z",
       "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
@@ -121,6 +121,135 @@
   ],
   "events": [
     {
+      "id": "23343134970",
+      "type": "ReleaseEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1379639881,
+        "name": "Zakkyaulia/pemobKilas",
+        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
+      },
+      "payload": {
+        "action": "published",
+        "release": {
+          "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/releases/481071885",
+          "assets_url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/releases/481071885/assets",
+          "upload_url": "https://uploads.github.com/repos/Zakkyaulia/pemobKilas/releases/481071885/assets{?name,label}",
+          "html_url": "https://github.com/Zakkyaulia/pemobKilas/releases/tag/v1.0.5",
+          "id": 481071885,
+          "author": {
+            "login": "Zakkyaulia",
+            "id": 164708214,
+            "node_id": "U_kgDOCdE_dg",
+            "avatar_url": "https://avatars.githubusercontent.com/u/164708214?v=4",
+            "gravatar_id": "",
+            "url": "https://api.github.com/users/Zakkyaulia",
+            "html_url": "https://github.com/Zakkyaulia",
+            "followers_url": "https://api.github.com/users/Zakkyaulia/followers",
+            "following_url": "https://api.github.com/users/Zakkyaulia/following{/other_user}",
+            "gists_url": "https://api.github.com/users/Zakkyaulia/gists{/gist_id}",
+            "starred_url": "https://api.github.com/users/Zakkyaulia/starred{/owner}{/repo}",
+            "subscriptions_url": "https://api.github.com/users/Zakkyaulia/subscriptions",
+            "organizations_url": "https://api.github.com/users/Zakkyaulia/orgs",
+            "repos_url": "https://api.github.com/users/Zakkyaulia/repos",
+            "events_url": "https://api.github.com/users/Zakkyaulia/events{/privacy}",
+            "received_events_url": "https://api.github.com/users/Zakkyaulia/received_events",
+            "type": "User",
+            "user_view_type": "public",
+            "site_admin": false
+          },
+          "node_id": "RE_kwDOUjuiSc4crJMN",
+          "tag_name": "v1.0.5",
+          "target_commitish": "main",
+          "name": "KILAS v1.0.5",
+          "draft": false,
+          "immutable": false,
+          "prerelease": false,
+          "created_at": "2026-12-14T03:32:44Z",
+          "updated_at": "2026-12-14T03:35:20Z",
+          "published_at": "2026-12-14T03:35:20Z",
+          "assets": [
+            {
+              "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/releases/assets/877643559",
+              "id": 877643559,
+              "node_id": "RA_kwDOUjuiSc40T8cn",
+              "name": "KILAS-v1.0.5.apk",
+              "label": null,
+              "uploader": {
+                "login": "Zakkyaulia",
+                "id": 164708214,
+                "node_id": "U_kgDOCdE_dg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/164708214?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Zakkyaulia",
+                "html_url": "https://github.com/Zakkyaulia",
+                "followers_url": "https://api.github.com/users/Zakkyaulia/followers",
+                "following_url": "https://api.github.com/users/Zakkyaulia/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Zakkyaulia/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Zakkyaulia/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Zakkyaulia/subscriptions",
+                "organizations_url": "https://api.github.com/users/Zakkyaulia/orgs",
+                "repos_url": "https://api.github.com/users/Zakkyaulia/repos",
+                "events_url": "https://api.github.com/users/Zakkyaulia/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Zakkyaulia/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "application/vnd.android.package-archive",
+              "state": "uploaded",
+              "size": 79291211,
+              "digest": "sha256:2e3abf9beb9b1bded83190e3a3c306158c66e4efb37d283a088d7e209d7fc9d6",
+              "download_count": 1,
+              "created_at": "2026-12-14T03:35:05Z",
+              "updated_at": "2026-12-14T03:35:13Z",
+              "browser_download_url": "https://github.com/Zakkyaulia/pemobKilas/releases/download/v1.0.5/KILAS-v1.0.5.apk"
+            }
+          ],
+          "tarball_url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/tarball/v1.0.5",
+          "zipball_url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/zipball/v1.0.5",
+          "body": "Baru: uji notifikasi pengingat draft lokal di Menu Testing.\r\n\r\nCara memasang atau memperbarui:\r\n\r\n1. Unduh KILAS-v1.0.5.apk di bagian Assets.\r\n2. Buka file-nya dan izinkan \"Instal dari sumber tidak dikenal\".\r\n3. Saat pertama dibuka, tunggu hingga 1 menit karena server mungkin sedang bangun.",
+          "short_description_html": "<p>Baru: uji notifikasi pengingat draft lokal di Menu Testing.</p>\n<p>Cara memasang atau memperbarui:</p>\n<ol>\n<li>Unduh KILAS-v1.0.5.apk di bagian Assets.</li>\n<li>Buka file-nya dan izinkan \"Instal dari sumber tidak dikenal\".</li>\n<li>S\u2026</li>\n</ol>",
+          "is_short_description_html_truncated": true
+        }
+      },
+      "public": true,
+      "created_at": "2026-12-14T03:35:20Z"
+    },
+    {
+      "id": "30073258308",
+      "type": "PushEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1379639881,
+        "name": "Zakkyaulia/pemobKilas",
+        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
+      },
+      "payload": {
+        "repository_id": 1379639881,
+        "push_id": 54473692456,
+        "ref": "refs/heads/main",
+        "head": "5cf78be6481144baac111a8560c21a8c66764dfc",
+        "before": "75bd41a013482a8ae1b559df0282060ce8c66e1b"
+      },
+      "public": true,
+      "created_at": "2026-12-13T09:03:22Z"
+    },
+    {
       "id": "23304614591",
       "type": "ReleaseEvent",
       "actor": {
@@ -173,9 +302,46 @@
           "immutable": false,
           "prerelease": false,
           "created_at": "2026-12-13T12:57:47Z",
-          "updated_at": "2026-12-13T17:18:51Z",
+          "updated_at": "2026-12-14T01:03:03Z",
           "published_at": "2026-12-13T17:18:51Z",
-          "assets": [],
+          "assets": [
+            {
+              "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/releases/assets/877163912",
+              "id": 877163912,
+              "node_id": "RA_kwDOUjuiSc40SHWI",
+              "name": "KILAS-v1.0.4.apk",
+              "label": null,
+              "uploader": {
+                "login": "Zakkyaulia",
+                "id": 164708214,
+                "node_id": "U_kgDOCdE_dg",
+                "avatar_url": "https://avatars.githubusercontent.com/u/164708214?v=4",
+                "gravatar_id": "",
+                "url": "https://api.github.com/users/Zakkyaulia",
+                "html_url": "https://github.com/Zakkyaulia",
+                "followers_url": "https://api.github.com/users/Zakkyaulia/followers",
+                "following_url": "https://api.github.com/users/Zakkyaulia/following{/other_user}",
+                "gists_url": "https://api.github.com/users/Zakkyaulia/gists{/gist_id}",
+                "starred_url": "https://api.github.com/users/Zakkyaulia/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/Zakkyaulia/subscriptions",
+                "organizations_url": "https://api.github.com/users/Zakkyaulia/orgs",
+                "repos_url": "https://api.github.com/users/Zakkyaulia/repos",
+                "events_url": "https://api.github.com/users/Zakkyaulia/events{/privacy}",
+                "received_events_url": "https://api.github.com/users/Zakkyaulia/received_events",
+                "type": "User",
+                "user_view_type": "public",
+                "site_admin": false
+              },
+              "content_type": "application/vnd.android.package-archive",
+              "state": "uploaded",
+              "size": 79291211,
+              "digest": "sha256:44d4c3d556b17e32561a3abc3a5ff72a86dbf204aa8a3208be899f40c04bde6b",
+              "download_count": 1,
+              "created_at": "2026-12-14T01:01:38Z",
+              "updated_at": "2026-12-14T01:03:03Z",
+              "browser_download_url": "https://github.com/Zakkyaulia/pemobKilas/releases/download/v1.0.4/KILAS-v1.0.4.apk"
+            }
+          ],
           "tarball_url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/tarball/v1.0.4",
           "zipball_url": "https://api.github.com/repos/Zakkyaulia/pemobKilas/zipball/v1.0.4",
           "body": "Perbaikan: Ada perubahan minor\r\n\r\nCara memasang atau memperbarui:\r\n\r\nUnduh KILAS-v1.0.3.apk di bagian Assets.\r\nBuka file-nya dan izinkan \"Instal dari sumber tidak dikenal\".\r\nSaat pertama dibuka, tunggu hingga 1 menit karena server mungkin sedang bangun.",
@@ -582,7 +748,7 @@
               "state": "uploaded",
               "size": 79291183,
               "digest": "sha256:8b5c90db033cdc9b93ff57bbe6c1ef663ebf7b8788816ffbd96ec0cc1b94c3b5",
-              "download_count": 6,
+              "download_count": 7,
               "created_at": "2026-12-13T08:14:53Z",
               "updated_at": "2026-12-13T08:15:04Z",
               "browser_download_url": "https://github.com/Zakkyaulia/pemobKilas/releases/download/v1.0.0/KILAS-v1.0.0.apk"
@@ -887,7 +1053,7 @@
     }
   ],
   "contributions_data": {
-    "totalContributions": 122,
+    "totalContributions": 124,
     "weeks": [
       {
         "contributionDays": [
@@ -2923,6 +3089,11 @@
             "contributionCount": 10,
             "date": "2026-12-13",
             "weekday": 0
+          },
+          {
+            "contributionCount": 3,
+            "date": "2026-12-14",
+            "weekday": 1
           }
         ]
       }
