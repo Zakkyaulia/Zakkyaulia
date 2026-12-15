@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T08:23:56.028750+00:00",
+  "fetched_at": "2026-12-15T05:54:28.017295+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -18,20 +18,20 @@
     "author": "Zakky Aulia Aldrin"
   },
   "language_line_counts": {
+    "Python": 1325,
     "Dart": 16653,
     "Swift": 6,
     "Kotlin": 10,
-    "Python": 1325,
     "TypeScript": 3604,
     "CSS": 1417,
     "JavaScript": 442,
     "HTML": 484
   },
   "language_commit_counts": {
+    "Python": 5,
     "Dart": 320,
     "Swift": 3,
     "Kotlin": 2,
-    "Python": 5,
     "TypeScript": 70,
     "CSS": 2,
     "JavaScript": 2,
@@ -39,18 +39,18 @@
   },
   "recent_repos": [
     {
-      "name": "pemobKilas",
-      "language": "Dart",
-      "pushed_at": "2026-12-14T03:45:42Z",
-      "updated_at": "2026-11-06T02:03:52Z",
+      "name": "Zakkyaulia",
+      "language": "Python",
+      "pushed_at": "2026-12-14T08:23:57Z",
+      "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
     },
     {
-      "name": "Zakkyaulia",
-      "language": "Python",
-      "pushed_at": "2026-12-13T18:40:09Z",
-      "updated_at": "2026-11-12T09:58:20Z",
+      "name": "pemobKilas",
+      "language": "Dart",
+      "pushed_at": "2026-12-14T03:45:42Z",
+      "updated_at": "2026-11-06T02:03:52Z",
       "stargazers_count": 0,
       "fork": false
     },
@@ -120,6 +120,110 @@
     }
   ],
   "events": [
+    {
+      "id": "30177132005",
+      "type": "PushEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1379639881,
+        "name": "Zakkyaulia/pemobKilas",
+        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
+      },
+      "payload": {
+        "repository_id": 1379639881,
+        "push_id": 54578836195,
+        "ref": "refs/heads/main",
+        "head": "c1afce7f397f2b9c48610ef1761c4148f12f75e1",
+        "before": "28672767ea6f156ac2b81f657d4df9629b2bbf28"
+      },
+      "public": true,
+      "created_at": "2026-12-14T03:45:43Z"
+    },
+    {
+      "id": "30147150944",
+      "type": "PushEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1379639881,
+        "name": "Zakkyaulia/pemobKilas",
+        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
+      },
+      "payload": {
+        "repository_id": 1379639881,
+        "push_id": 54494146766,
+        "ref": "refs/heads/main",
+        "head": "1d01335a22dd2bb3003f5d48fc714a77eb3fa532",
+        "before": "020cb3cbe476e54ba64f24659b02b2a44a960972"
+      },
+      "public": true,
+      "created_at": "2026-12-13T12:58:00Z"
+    },
+    {
+      "id": "30126769362",
+      "type": "PushEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1447634697,
+        "name": "Ghezy123/BE-KILAS",
+        "url": "https://api.github.com/repos/Ghezy123/BE-KILAS"
+      },
+      "payload": {
+        "repository_id": 1447634697,
+        "push_id": 54472398698,
+        "ref": "refs/heads/main",
+        "head": "7ea7eccbc96be9ced724446efb419e66c3f9793a",
+        "before": "b15ad3b2e4c81fd708178fadab953461e3709737"
+      },
+      "public": true,
+      "created_at": "2026-12-13T08:47:39Z"
+    },
+    {
+      "id": "30124256389",
+      "type": "PushEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1379639881,
+        "name": "Zakkyaulia/pemobKilas",
+        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
+      },
+      "payload": {
+        "repository_id": 1379639881,
+        "push_id": 54469595934,
+        "ref": "refs/heads/main",
+        "head": "e7ccc84e778b3904398dc32b0d2f5798d5737047",
+        "before": "1e4330b990adfd052b00917c27ae665f3a0eb8ad"
+      },
+      "public": true,
+      "created_at": "2026-12-13T08:12:40Z"
+    },
     {
       "id": "23343134970",
       "type": "ReleaseEvent",
@@ -998,58 +1102,6 @@
       },
       "public": true,
       "created_at": "2026-11-13T14:02:40Z"
-    },
-    {
-      "id": "27245339162",
-      "type": "PushEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1379639881,
-        "name": "Zakkyaulia/pemobKilas",
-        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
-      },
-      "payload": {
-        "repository_id": 1379639881,
-        "push_id": 50398322067,
-        "ref": "refs/heads/main",
-        "head": "0188541fc5732bc408c1da9d5f5220ae6a18fe5d",
-        "before": "f6ee36a54da825773b3d0f092ddb4863005d4df5"
-      },
-      "public": true,
-      "created_at": "2026-11-15T13:47:31Z"
-    },
-    {
-      "id": "27238162915",
-      "type": "PushEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1280481838,
-        "name": "Zakkyaulia/web_prof",
-        "url": "https://api.github.com/repos/Zakkyaulia/web_prof"
-      },
-      "payload": {
-        "repository_id": 1280481838,
-        "push_id": 50386337558,
-        "ref": "refs/heads/alternatif",
-        "head": "a8d884a61ecb6550702dfc84c33197a04f334cd7",
-        "before": "a0cd5e406c705b8f1c839a16444f0c4b565f9dc3"
-      },
-      "public": true,
-      "created_at": "2026-11-15T11:15:04Z"
     }
   ],
   "contributions_data": {
@@ -3094,6 +3146,11 @@
             "contributionCount": 3,
             "date": "2026-12-14",
             "weekday": 1
+          },
+          {
+            "contributionCount": 0,
+            "date": "2026-12-15",
+            "weekday": 2
           }
         ]
       }
