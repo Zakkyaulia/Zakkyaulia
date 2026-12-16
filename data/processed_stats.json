@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-15T12:54:28.020960+07:00",
+  "processed_at": "2026-12-16T08:45:00.978671+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -71,7 +71,7 @@
     }
   },
   "card1_last_active": {
-    "value": "kemarin",
+    "value": "2 hari lalu",
     "subtitle": "aktivitas publik terbaru",
     "repo": "pemobKilas"
   },
@@ -866,7 +866,7 @@
           "weekday": 2,
           "day": 16,
           "month": 12,
-          "is_future": true
+          "is_future": false
         },
         {
           "date": "2026-12-17",
@@ -919,21 +919,21 @@
   "recent_activities": [
     {
       "action": "Mengirim perubahan kode",
-      "repo": "pemobKilas",
-      "icon": "commit",
-      "relative_time": "kemarin"
-    },
-    {
-      "action": "Mengirim perubahan kode",
-      "repo": "pemobKilas",
-      "icon": "commit",
-      "relative_time": "2 hari lalu"
-    },
-    {
-      "action": "Mengirim perubahan kode",
       "repo": "BE-KILAS",
       "icon": "commit",
       "relative_time": "2 hari lalu"
+    },
+    {
+      "action": "Mengirim perubahan kode",
+      "repo": "pemobKilas",
+      "icon": "commit",
+      "relative_time": "2 hari lalu"
+    },
+    {
+      "action": "Mengirim perubahan kode",
+      "repo": "pemobKilas",
+      "icon": "commit",
+      "relative_time": "3 hari lalu"
     }
   ]
 }

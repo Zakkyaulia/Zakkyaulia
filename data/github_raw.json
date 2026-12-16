@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T05:54:28.017295+00:00",
+  "fetched_at": "2026-12-16T01:45:00.969649+00:00",
   "username": "Zakkyaulia",
   "user_profile": {
     "login": "Zakkyaulia",
@@ -41,7 +41,7 @@
     {
       "name": "Zakkyaulia",
       "language": "Python",
-      "pushed_at": "2026-12-14T08:23:57Z",
+      "pushed_at": "2026-12-15T05:54:29Z",
       "updated_at": "2026-11-12T09:58:20Z",
       "stargazers_count": 0,
       "fork": false
@@ -120,6 +120,58 @@
     }
   ],
   "events": [
+    {
+      "id": "30240459978",
+      "type": "PushEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1447634697,
+        "name": "Ghezy123/BE-KILAS",
+        "url": "https://api.github.com/repos/Ghezy123/BE-KILAS"
+      },
+      "payload": {
+        "repository_id": 1447634697,
+        "push_id": 54578882881,
+        "ref": "refs/heads/main",
+        "head": "9cdcdf3e81e2aa804349bf5b627ac6188dc95634",
+        "before": "bf503e5811a866e0b3ebcdeecc9e1b3b4afd3a7c"
+      },
+      "public": true,
+      "created_at": "2026-12-14T03:46:12Z"
+    },
+    {
+      "id": "30240346557",
+      "type": "PushEvent",
+      "actor": {
+        "id": 164708214,
+        "login": "Zakkyaulia",
+        "display_login": "Zakkyaulia",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/Zakkyaulia",
+        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
+      },
+      "repo": {
+        "id": 1379639881,
+        "name": "Zakkyaulia/pemobKilas",
+        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
+      },
+      "payload": {
+        "repository_id": 1379639881,
+        "push_id": 54577754728,
+        "ref": "refs/heads/main",
+        "head": "28672767ea6f156ac2b81f657d4df9629b2bbf28",
+        "before": "dd453ccaa4bfff3dba6cc5ba2416e608dfd305cb"
+      },
+      "public": true,
+      "created_at": "2026-12-14T03:34:02Z"
+    },
     {
       "id": "30177132005",
       "type": "PushEvent",
@@ -1049,59 +1101,6 @@
       },
       "public": true,
       "created_at": "2026-11-20T13:19:55Z"
-    },
-    {
-      "id": "27367488230",
-      "type": "CreateEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1280481838,
-        "name": "Zakkyaulia/web_prof",
-        "url": "https://api.github.com/repos/Zakkyaulia/web_prof"
-      },
-      "payload": {
-        "ref": "alternatif",
-        "ref_type": "branch",
-        "full_ref": "refs/heads/alternatif",
-        "master_branch": "main",
-        "description": null,
-        "pusher_type": "user"
-      },
-      "public": true,
-      "created_at": "2026-11-15T11:10:31Z"
-    },
-    {
-      "id": "27268768937",
-      "type": "PushEvent",
-      "actor": {
-        "id": 164708214,
-        "login": "Zakkyaulia",
-        "display_login": "Zakkyaulia",
-        "gravatar_id": "",
-        "url": "https://api.github.com/users/Zakkyaulia",
-        "avatar_url": "https://avatars.githubusercontent.com/u/164708214?"
-      },
-      "repo": {
-        "id": 1379639881,
-        "name": "Zakkyaulia/pemobKilas",
-        "url": "https://api.github.com/repos/Zakkyaulia/pemobKilas"
-      },
-      "payload": {
-        "repository_id": 1379639881,
-        "push_id": 50165874031,
-        "ref": "refs/heads/main",
-        "head": "f6ee36a54da825773b3d0f092ddb4863005d4df5",
-        "before": "3edf1af4867a121c0e1c8abdc6a4ad49724b2be2"
-      },
-      "public": true,
-      "created_at": "2026-11-13T14:02:40Z"
     }
   ],
   "contributions_data": {
@@ -3151,6 +3150,11 @@
             "contributionCount": 0,
             "date": "2026-12-15",
             "weekday": 2
+          },
+          {
+            "contributionCount": 0,
+            "date": "2026-12-16",
+            "weekday": 3
           }
         ]
       }
