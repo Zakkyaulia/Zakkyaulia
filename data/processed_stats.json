@@ -1,5 +1,5 @@
 {
-  "processed_at": "2026-12-27T17:49:59.695192+07:00",
+  "processed_at": "2026-12-28T00:11:44.771945+07:00",
   "locale": "id",
   "labels": {
     "last_active_title": "Terakhir aktif",
@@ -71,7 +71,7 @@
     }
   },
   "card1_last_active": {
-    "value": "13 hari lalu",
+    "value": "14 hari lalu",
     "subtitle": "aktivitas publik terbaru",
     "repo": "pemobKilas"
   },
@@ -89,7 +89,7 @@
     "name": "Zakkyaulia",
     "language": "Python",
     "language_color": "#3572a5",
-    "relative_time": "7 jam lalu"
+    "relative_time": "kemarin"
   },
   "languages": [
     {
@@ -125,71 +125,6 @@
   ],
   "heatmap": {
     "weeks": [
-      [
-        {
-          "date": "2026-10-05",
-          "count": 0,
-          "level": 0,
-          "weekday": 0,
-          "day": 5,
-          "month": 10,
-          "is_future": false
-        },
-        {
-          "date": "2026-10-06",
-          "count": 2,
-          "level": 2,
-          "weekday": 1,
-          "day": 6,
-          "month": 10,
-          "is_future": false
-        },
-        {
-          "date": "2026-10-07",
-          "count": 0,
-          "level": 0,
-          "weekday": 2,
-          "day": 7,
-          "month": 10,
-          "is_future": false
-        },
-        {
-          "date": "2026-10-08",
-          "count": 0,
-          "level": 0,
-          "weekday": 3,
-          "day": 8,
-          "month": 10,
-          "is_future": false
-        },
-        {
-          "date": "2026-10-09",
-          "count": 0,
-          "level": 0,
-          "weekday": 4,
-          "day": 9,
-          "month": 10,
-          "is_future": false
-        },
-        {
-          "date": "2026-10-10",
-          "count": 0,
-          "level": 0,
-          "weekday": 5,
-          "day": 10,
-          "month": 10,
-          "is_future": false
-        },
-        {
-          "date": "2026-10-11",
-          "count": 0,
-          "level": 0,
-          "weekday": 6,
-          "day": 11,
-          "month": 10,
-          "is_future": false
-        }
-      ],
       [
         {
           "date": "2026-10-12",
@@ -904,35 +839,101 @@
           "month": 12,
           "is_future": false
         }
+      ],
+      [
+        {
+          "date": "2026-12-28",
+          "count": 0,
+          "level": 0,
+          "weekday": 0,
+          "day": 28,
+          "month": 12,
+          "is_future": false
+        },
+        {
+          "date": "2026-12-29",
+          "count": 0,
+          "level": 0,
+          "weekday": 1,
+          "day": 29,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2026-12-30",
+          "count": 0,
+          "level": 0,
+          "weekday": 2,
+          "day": 30,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2026-12-31",
+          "count": 0,
+          "level": 0,
+          "weekday": 3,
+          "day": 31,
+          "month": 12,
+          "is_future": true
+        },
+        {
+          "date": "2027-01-01",
+          "count": 0,
+          "level": 0,
+          "weekday": 4,
+          "day": 1,
+          "month": 1,
+          "is_future": true
+        },
+        {
+          "date": "2027-01-02",
+          "count": 0,
+          "level": 0,
+          "weekday": 5,
+          "day": 2,
+          "month": 1,
+          "is_future": true
+        },
+        {
+          "date": "2027-01-03",
+          "count": 0,
+          "level": 0,
+          "weekday": 6,
+          "day": 3,
+          "month": 1,
+          "is_future": true
+        }
       ]
     ],
     "month_columns": {
       "0": "Okt",
-      "3": "Nov",
-      "8": "Des"
+      "2": "Nov",
+      "7": "Des",
+      "11": "Jan"
     },
-    "active_weeks": 10,
+    "active_weeks": 9,
     "total_weeks": 12,
-    "active_weeks_text": "Aktif 10 dari 12 minggu"
+    "active_weeks_text": "Aktif 9 dari 12 minggu"
   },
   "recent_activities": [
     {
       "action": "Mengirim perubahan kode",
       "repo": "BE-KILAS",
       "icon": "commit",
-      "relative_time": "13 hari lalu"
-    },
-    {
-      "action": "Mengirim perubahan kode",
-      "repo": "pemobKilas",
-      "icon": "commit",
-      "relative_time": "13 hari lalu"
+      "relative_time": "14 hari lalu"
     },
     {
       "action": "Mengirim perubahan kode",
       "repo": "pemobKilas",
       "icon": "commit",
       "relative_time": "14 hari lalu"
+    },
+    {
+      "action": "Mengirim perubahan kode",
+      "repo": "pemobKilas",
+      "icon": "commit",
+      "relative_time": "15 hari lalu"
     }
   ]
 }
